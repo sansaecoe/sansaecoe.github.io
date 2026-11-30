@@ -649,6 +649,20 @@ button {
   margin-top: 0;
 }
 
+/* the two bold lines that stand alone — centred across the sheet,
+   the second of them breaking where the sentence itself takes a breath */
+
+.prose--center {
+  max-width: none;
+  text-align: center;
+}
+
+/* the story picks itself up again under the opening line */
+
+.prose--lead.prose--center + .prose {
+  margin-top: 2em;
+}
+
 /* a quiet gap where the story changes its footing */
 
 .prose--breath {
