@@ -655,6 +655,7 @@ button {
 .prose--center {
   max-width: none;
   text-align: center;
+  text-wrap: balance;
 }
 
 /* the story picks itself up again under the opening line */
