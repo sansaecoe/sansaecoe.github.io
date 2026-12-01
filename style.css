@@ -770,6 +770,11 @@ button {
   color: var(--muted);
 }
 
+/* the opening time of an exception day never splits across two lines */
+.hours-dec-time {
+  white-space: nowrap;
+}
+
 .hours-note {
   margin: 8px 0 0;
   font-size: 12.5px;
