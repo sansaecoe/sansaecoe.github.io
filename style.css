@@ -770,7 +770,8 @@ button {
   color: var(--muted);
 }
 
-/* the opening time of an exception day never splits across two lines */
+/* the 'we are open anyway' part of an exception day stays on one line
+   (the date, the words and the hours never split across two lines) */
 .hours-dec-time {
   white-space: nowrap;
 }
