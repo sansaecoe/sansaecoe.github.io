@@ -303,10 +303,11 @@
   var SAUCER_STOCK_TIMEOUT = 6000;
 
   /* the days we cannot hand a cup over: every Wednesday, plus any one-off
-     closing day of our own. add an ISO date here when one comes (none right
-     now — the 24 Nov 2026 one-off closing has passed and is gone). */
+     closing day of our own (the December 2026 ones below). a Wednesday on
+     which we do open anyway goes in OPEN_DATES, and that wins. */
   var CLOSED_WEEKDAY = 3;
-  var CLOSED_DATES = [];
+  var CLOSED_DATES = ['2026-12-17', '2026-12-18', '2026-12-27', '2026-12-29'];
+  var OPEN_DATES = ['2026-12-30'];
 
   /* the pickup is from the day after the order is written, as the form says */
   var PICKUP_FROM_TOMORROW = true;
@@ -354,6 +355,7 @@
   /* why this day cannot be chosen, if it cannot */
   function closedReason(iso) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '')) return null;
+    if (OPEN_DATES.indexOf(iso) !== -1) return null;
     if (CLOSED_DATES.indexOf(iso) !== -1) return 'order.closedDate';
     if (new Date(iso + 'T00:00:00').getDay() === CLOSED_WEEKDAY) return 'order.wed';
     return null;

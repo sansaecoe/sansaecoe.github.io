@@ -763,6 +763,13 @@ button {
   color: var(--ink-soft);
 }
 
+/* the December schedule: a second line under the weekday closings, tighter
+   to the one above it so the two read as one block of exceptions */
+.hours-dec {
+  margin-top: 3px;
+  color: var(--muted);
+}
+
 .hours-note {
   margin: 8px 0 0;
   font-size: 12.5px;
