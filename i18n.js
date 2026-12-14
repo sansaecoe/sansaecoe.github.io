@@ -103,7 +103,14 @@ window.SANSAECOE_I18N = {
     /* ---- rental ---- */
     "rental.kicker": "Rental",
     "rental.title": "Space rental",
-    "rental.p1": "For rental enquiries, please send us a message on Instagram at <a href=\"https://www.instagram.com/sansaecoe\" target=\"_blank\" rel=\"noopener noreferrer\">@sansaecoe</a>. (Available from 2 hours up to 1 full day)",
+    "rental.p1": "For rental enquiries, please send us a message on Instagram at <a href=\"https://www.instagram.com/sansaecoe\" target=\"_blank\" rel=\"noopener noreferrer\">@sansaecoe</a>.",
+    "rental.p2": "Rentals are available for product or portrait shoots, book talks, and small cultural or brand events only. Private social gatherings are not accepted.",
+    "rental.infoTitle": "Details",
+    "rental.rule1": "Outside regular hours preferred, though up to 1 hour overlap can be arranged. (Winter hours: 13:00–18:00, Fri–Sat until 20:30, closed Wed)",
+    "rental.rule2": "Fee: ₩100,000 for 2 hours, ₩40,000 per extra hour, ₩250,000 full day (VAT excluded, drinks not included)",
+    "rental.rule3": "1 complimentary drink per person for rentals of 4 hours or more (up to 4 drinks).",
+    "rental.rule4": "Both of us (2 hosts) stay on-site during the rental for smooth coordination and care of the space.",
+    "rental.rule5": "No on-site parking (use the Parking Friends app on weekdays, or nearby public parking on weekends).",
     "rental.alt": "The cream door of sansaecoe in the sun, with a little wooden birdhouse on the wall beside it",
     "rental.btn": "Ask us on Instagram <span class=\"arrow\" aria-hidden=\"true\">↗</span>",
 
@@ -324,7 +331,14 @@ window.SANSAECOE_I18N = {
     /* ---- rental ---- */
     "rental.kicker": "Rental",
     "rental.title": "貸切のご案内",
-    "rental.p1": "貸切のご相談は、Instagram <a href=\"https://www.instagram.com/sansaecoe\" target=\"_blank\" rel=\"noopener noreferrer\">@sansaecoe</a> までメッセージをお願いします。(基本2時間から1日貸切まで可能)",
+    "rental.p1": "貸切のご相談は、Instagram <a href=\"https://www.instagram.com/sansaecoe\" target=\"_blank\" rel=\"noopener noreferrer\">@sansaecoe</a> までメッセージをお願いします。",
+    "rental.p2": "商品・人物撮影、ブックトークや小規模な文化・ブランドイベントなど目的に限って承っており、親睦会など個人的な集まりでの貸切は行っておりません。",
+    "rental.infoTitle": "ご案内事項",
+    "rental.rule1": "営業時間外での貸切を優先しておりますが、1時間程度の重なりであれば調整可能です。(冬季 13:00–18:00、金・土 20:30まで、水曜定休)",
+    "rental.rule2": "料金：基本2時間 100,000ウォン / 追加1時間ごと 40,000ウォン / 終日 250,000ウォン（税別・ドリンク別）",
+    "rental.rule3": "4時間以上のご利用で、お一人様につきドリンク1杯をご提供します（最大4杯）。",
+    "rental.rule4": "円滑な進行と備品管理のため、貸切時間中はスタッフ2名が店内に常駐いたします。",
+    "rental.rule5": "駐車場はございません（平日はシェア駐車アプリ「Parking Friends」、週末は近隣の公営駐車場をご利用ください）。",
     "rental.alt": "日差しの当たるサンセコエのクリーム色のドアと、その横の壁に掛かった小さな木の巣箱",
     "rental.btn": "Instagramで問い合わせる <span class=\"arrow\" aria-hidden=\"true\">↗</span>",
 
@@ -539,7 +553,14 @@ window.SANSAECOE_I18N = {
     /* ---- rental ---- */
     "rental.kicker": "Rental",
     "rental.title": "空間租借",
-    "rental.p1": "想租借空間，請到 Instagram <a href=\"https://www.instagram.com/sansaecoe\" target=\"_blank\" rel=\"noopener noreferrer\">@sansaecoe</a> 私訊我們。（基本 2 小時起，最多可租一整天）",
+    "rental.p1": "想租借空間，請到 Instagram <a href=\"https://www.instagram.com/sansaecoe\" target=\"_blank\" rel=\"noopener noreferrer\">@sansaecoe</a> 私訊我們。",
+    "rental.p2": "空間僅開放於商品或人物拍攝、新書分享會、小型文化或品牌活動等用途，不提供一般聚會或私人聯誼包場。",
+    "rental.infoTitle": "租借須知",
+    "rental.rule1": "以非營業時間租借為主，若與營業時間重疊約 1 小時內可視情況協調。（冬季 13:00–18:00，週五・六至 20:30，週三公休）",
+    "rental.rule2": "費用：基本 2 小時 100,000 韓元 / 加時每小時 40,000 韓元 / 全日包場 250,000 韓元（未稅、不含飲品）",
+    "rental.rule3": "租借滿 4 小時以上，每人贈送飲品 1 杯（最多 4 杯）。",
+    "rental.rule4": "為確保進行順利與器物維護，租借期間店內兩位主理人也會在場。",
+    "rental.rule5": "無提供停車位（平日可使用「Parking Friends」共享停車 App，週末請利用周邊公有停車場）。",
     "rental.alt": "陽光下的 sansaecoe 奶油色大門，門邊牆上掛著一座小小的木鳥屋",
     "rental.btn": "到 Instagram 問我們 <span class=\"arrow\" aria-hidden=\"true\">↗</span>",
     /* ---- cookie box ---- */
