@@ -107,8 +107,6 @@ window.SANSAECOE_I18N = {
     "rental.infoTitle": "Before you ask",
     "rental.rule1": "Product or portrait shoots, book talks, and small cultural/brand events only",
     "rental.rule2": "Private social gatherings not accepted",
-    "rental.rule3": "Both of us (2 hosts) stay on-site for smooth coordination and care of the space",
-    "rental.rule4": "No parking (Parking Friends app on weekdays, public parking nearby on weekends)",
     "rental.alt": "The cream door of sansaecoe in the sun, with a little wooden birdhouse on the wall beside it",
     "rental.btn": "Ask us on Instagram <span class=\"arrow\" aria-hidden=\"true\">↗</span>",
 
@@ -333,8 +331,6 @@ window.SANSAECOE_I18N = {
     "rental.infoTitle": "ご利用案内",
     "rental.rule1": "商品・人物撮影、ブックトーク・小規模な文化/ブランドイベントのみ可",
     "rental.rule2": "親睦会など個人的な集まりでの貸切不可",
-    "rental.rule3": "円滑な進行と備品管理のため、スタッフ2名が店内に常駐",
-    "rental.rule4": "駐車場なし（平日は「Parking Friends」、週末は近隣の公営駐車場をご利用ください）",
     "rental.alt": "日差しの当たるサンセコエのクリーム色のドアと、その横の壁に掛かった小さな木の巣箱",
     "rental.btn": "Instagramで問い合わせる <span class=\"arrow\" aria-hidden=\"true\">↗</span>",
 
@@ -553,8 +549,6 @@ window.SANSAECOE_I18N = {
     "rental.infoTitle": "租借須知",
     "rental.rule1": "僅限商品或人物拍攝、新書分享會、小型文化或品牌活動",
     "rental.rule2": "不提供一般聚會或私人聯誼包場",
-    "rental.rule3": "為確保進行順利與器物維護，兩位主理人會於店內在場",
-    "rental.rule4": "無提供停車位（平日可用「Parking Friends」，週末請利用周邊公有停車場）",
     "rental.alt": "陽光下的 sansaecoe 奶油色大門，門邊牆上掛著一座小小的木鳥屋",
     "rental.btn": "到 Instagram 問我們 <span class=\"arrow\" aria-hidden=\"true\">↗</span>",
     /* ---- cookie box ---- */
