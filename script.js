@@ -306,7 +306,7 @@
      closing day of our own (the December 2026 ones below). a Wednesday on
      which we do open anyway goes in OPEN_DATES, and that wins. */
   var CLOSED_WEEKDAY = 3;
-  var CLOSED_DATES = ['2026-12-17', '2026-12-18', '2026-12-27', '2026-12-29'];
+  var CLOSED_DATES = ['2026-12-17', '2026-12-18', '2026-12-27'];
   var OPEN_DATES = ['2026-12-30'];
 
   /* the pickup is from the day after the order is written, as the form says */
